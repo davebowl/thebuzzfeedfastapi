@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Upload Video - TheBuzz.Feed</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="neon">
+  <div class="wrap">
+    <h2>Upload a Video</h2>
+    <form method="post" enctype="multipart/form-data">
+      <label>Video File:</label>
+      <input type="file" name="file" accept="video/mp4" required>
+
+      <label>Title:</label>
+      <input type="text" name="title" required>
+
+      <label>Uploader Name:</label>
+      <input type="text" name="uploader" required>
+
+      <label>Description:</label>
+      <textarea name="description" placeholder="Add a short description..."></textarea>
+
+      <label>Thumbnail (optional):</label>
+      <input type="file" name="thumbnail" accept="image/*">
+
+      <button type="submit">Upload</button>
+    </form>
+
+    <p><a href="/">Back to Feed</a></p>
+  </div>
+</body>
+</html>

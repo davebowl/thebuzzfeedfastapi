@@ -1,0 +1,28 @@
+
+body.neon{background:#07070a;color:#e9eef6;font-family:Inter,Arial,Helvetica,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;padding:18px}
+.card{background:#0b0d10;padding:12px;border-radius:8px}
+.center{max-width:720px;margin:60px auto;padding:20px}
+.wrap{padding:18px}
+textarea{width:100%;height:80px;margin:6px 0}
+.thumb {
+  width: 300px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.video-card {
+  margin: 20px;
+  padding: 10px;
+  border: 1px solid #333;
+  border-radius: 10px;
+  width: 320px;
+  display: inline-block;
+  vertical-align: top;
+  background: #111;
+}
+.video-card h3 {
+  margin: 8px 0;
+}
+
